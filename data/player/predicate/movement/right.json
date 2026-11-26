@@ -1,0 +1,14 @@
+{
+    "type": "entity_properties",
+    "entity": "this",
+    "predicate": {
+        "minecraft:type_specific/player": {
+            "input": {
+                "right": true,
+                "forward": false,
+                "left": false,
+                "backward": false
+            }
+        }
+    }
+}

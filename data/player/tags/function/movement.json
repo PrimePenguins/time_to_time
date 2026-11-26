@@ -1,0 +1,13 @@
+{
+    "values": [
+        "player:movement/foward",
+        "player:movement/foward_left",
+        "player:movement/foward_right",
+        "player:movement/backward",
+        "player:movement/backward_left",
+        "player:movement/backward_right",
+        "player:movement/left",
+        "player:movement/right",
+        "player:movement/jump"
+    ]
+}
